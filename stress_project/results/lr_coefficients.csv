@@ -1,0 +1,20 @@
+feature,label,coef
+z_act_moving_frac_24h,Hareketli zaman oranı (24 sa),-1.50284164922643
+z_conv_count_24h,Konuşma sayısı (24 sa),1.2666688674978883
+z_unlock_count_24h,Kilit açma sayısı (24 sa),-0.8863482927539164
+z_sleep_proxy_h_24h,En uzun kesintisiz kilitli süre (uyku proxy),-0.8608070797306241
+z_locked_min_3h,Telefon kilitli süre (son 3 sa),-0.6224438002308326
+z_locked_min_24h,Telefon kilitli süre (24 sa),0.532062985929407
+z_aud_noise_frac_24h,Gürültülü ortam oranı (24 sa),-0.5194322633865656
+z_conv_min_24h,Konuşma süresi (24 sa),-0.40495339535061986
+z_night_unlock_count_24h,Gece kilit açma (24 sa),-0.2961641580078749
+hour,Günün saati,-0.2943984493566063
+z_aud_noise_frac_3h,Gürültülü ortam oranı (son 3 sa),-0.27163302843202236
+z_aud_voice_frac_3h,Konuşma sesi oranı (son 3 sa),0.24490117748548626
+z_dark_min_24h,Karanlık ortam süresi (24 sa),0.22954105010376613
+z_unlock_count_3h,Kilit açma sayısı (son 3 sa),-0.1993168996551952
+z_act_moving_frac_3h,Hareketli zaman oranı (son 3 sa),-0.16065546047446008
+z_charge_min_24h,Şarjda geçen süre (24 sa),0.07013217154094101
+z_conv_min_3h,Konuşma süresi (son 3 sa),0.06467538688112204
+is_weekend,Hafta sonu,0.043423029107057504
+z_aud_voice_frac_24h,Konuşma sesi oranı (24 sa),-0.024727185478956158

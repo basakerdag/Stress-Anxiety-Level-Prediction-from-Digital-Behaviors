@@ -1,0 +1,303 @@
+== C:\Projects\stress_project\data\raw\ces ==  (267 dosya)
+[Demographics] 2 dosya, 0.0 MB: Data Dictionary.csv, demographics.csv
+[EMA] 4 dosya, 17.5 MB: covid_ema.csv, Data Dictionary (COVID EMA).csv, Data Dictionary (general EMA).csv, general_ema.csv
+[Raw Sensing\call_log] 4 dosya, 16.1 MB: (raw: atlandı)
+[Raw Sensing\running_apps] 27 dosya, 71.7 MB: (raw: atlandı)
+[Raw Sensing\sms_log] 4 dosya, 147.9 MB: (raw: atlandı)
+[Raw Sensing\unlock] 221 dosya, 1961.2 MB: (raw: atlandı)
+[.] 1 dosya, 0.0 MB: Readme.md
+[Sensing] 4 dosya, 544.8 MB: Data Dictionary (Daily).csv, Data Dictionary (Hourly).csv, sensing.csv, steps.csv
+
+== Tablolar ==
+
+--- Demographics\Data Dictionary.csv  (sütun=2, satır=3)
+3 özellik ailesi (aile | kullanılabilirlik | açıklama | birim):
+  uid | Unique user ID | uid
+  gender | Self-reported gender of the participant. | gender
+  race | Self-reported race of the participant. | race
+
+--- Demographics\demographics.csv  (sütun=3)
+sütunlar: uid, gender, race
+               uid gender   race
+0  3569e2f520db...   both  white
+1  ac70fe1f8115...      M  asian
+
+--- EMA\covid_ema.csv  (sütun=12, satır=16511)
+sütunlar: uid, day, COVID-1, COVID-2, COVID-3, COVID-4, COVID-5, COVID-6, COVID-7, COVID-8, COVID-9, COVID-10
+               uid       day  COVID-1  COVID-2  COVID-3  COVID-4  COVID-5  COVID-6  COVID-7  COVID-8  COVID-9  COVID-10
+0  1ff6d7f34acb...  20200317      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN      NaN       NaN
+1  1ff6d7f34acb...  20200320      5.0      7.0      6.0      6.0      4.0      6.0      4.0      2.0      3.0       4.0
+
+--- EMA\Data Dictionary (COVID EMA).csv  (sütun=5, satır=12)
+12 özellik ailesi (aile | kullanılabilirlik | açıklama | birim):
+  uid | All | Unique user ID
+  day | All | Date in the format YYYYMMDD
+  COVID-1 | All | How concerned are you about COVID-19? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-2 | All | How much has the COVID-19 situation impacted your day to day activitie | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Very much | No
+  COVID-3 | All | How much have you changed your behaviors in response to the COVID-19 s | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Very much | No
+  COVID-4 | All | How concerned are you for yourself regarding COVID-19? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-5 | All | How concerned are you for your classmates regarding COVID-19? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-6 | All | How concerned are you for your family regarding COVID-19? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-7 | All | How concerned are you about obtaining food, supplies, etc.?  | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-8 | All | How supported do you feel? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Extremely | No
+  COVID-9 | All | How much have you supported others? | 1: Not at All;
+2;
+3;
+4: Somewhat;
+5;
+6;
+7: Very much | No
+  COVID-10 | All | Is your social media usage: 1 (much less than normal) - 7 (much more t | 1: Much less than normal;
+2;
+3;
+4: Normal;
+5;
+6;
+7: Much more than nor | No
+
+--- EMA\Data Dictionary (general EMA).csv  (sütun=5, satır=19)
+19 özellik ailesi (aile | kullanılabilirlik | açıklama | birim):
+  uid | All | Unique user ID
+  day | All | Date in the format YYYYMMDD
+  pam | All | Photographic Affect Meter scores. The user chooses an image from 16 pi | 1 to 16 | Yes. Photographic Affect Meter.
+  phq4-1 | All | Over the last 2 weeks, how often have you been bothered by the followi | 0: Not at all;
+1: Several days;
+2: More than half the days;
+3: Nearly  | Yes. Patient Health Questionnaire 4.
+  phq4-2 | All | Over the last 2 weeks, how often have you been bothered by the followi | 0: Not at all;
+1: Several days;
+2: More than half the days;
+3: Nearly  | Yes. Patient Health Questionnaire 4.
+  phq4-3 | All | Over the last 2 weeks, how often have you been bothered by the followi | 0: Not at all;
+1: Several days;
+2: More than half the days;
+3: Nearly  | Yes. Patient Health Questionnaire 4.
+  phq4-4 | All | Over the last 2 weeks, how often have you been bothered by the followi | 0: Not at all;
+1: Several days;
+2: More than half the days;
+3: Nearly  | Yes. Patient Health Questionnaire 4.
+  phq4_resp_mean | All | Mean time spent on PHQ4 EMAs (in seconds)
+  phq4_resp_median | All | Median time spent on PHQ4 EMAs (in seconds)
+  phq4_score | All | Aggregated PHQ4 Score (Sum of PHQ4-1 to PHQ4-4)
+  social_level | All | Have you spent most of your time alone or with others today? | 1: Almost always alone;
+2: Mostly alone, a little time with others;
+3: | No.
+  sse3-1 | All | Right now, I worry about what other people think of me. | 1: Not at All;
+2: A Little Bit;
+3: Somewhat;
+4: Very Much;
+5: Extremel | Yes. State Self-Esteem Scale.
+  sse3-2 | All | Right now, I am pleased with my appearance. | 1: Not at All;
+2: A Little Bit;
+3: Somewhat;
+4: Very Much;
+5: Extremel | Yes. State Self-Esteem Scale.
+  sse3-3 | All | Right now, I feel as smart as others. | 1: Not at All;
+2: A Little Bit;
+3: Somewhat;
+4: Very Much;
+5: Extremel | Yes. State Self-Esteem Scale.
+  sse3-4 | All | Right now, Overall, I feel good about myself. | 1: Not at All;
+2: A Little Bit;
+3: Somewhat;
+4: Very Much;
+5: Extremel | Yes. State Self-Esteem Scale.
+  sse3_resp_mean | All | Mean time spent on self-esteem EMAs (in seconds)
+  sse3_resp_median | All | Median time spent on self-esteem EMAs (in seconds)
+  stress | All | Are you feeling stressed now? | 1: Not at All;
+2: A Little Bit;
+3: Somewhat;
+4: Very Much;
+5: Extremel | No.
+  avg_ema_spent_time | All | Average time spent on the EMA (in seconds)
+
+--- EMA\general_ema.csv  (sütun=19, satır=217155)
+sütunlar: uid, day, pam, phq4-1, phq4-2, phq4-3, phq4-4, phq4_resp_mean, phq4_resp_median, phq4_score, social_level, sse3-1, sse3-2, sse3-3, sse3-4, sse3_resp_mean, sse3_resp_median, stress, avg_ema_spent_time
+               uid       day  pam  phq4-1  phq4-2  phq4-3  phq4-4  phq4_resp_mean  phq4_resp_median  phq4_score  social_level  sse3-1  sse3-2  sse3-3  sse3-4  sse3_resp_mean  sse3_resp_median  stress  avg_ema_spent_time
+0  1ff6d7f34acb...  20170907  7.0     2.0     2.0     2.0     1.0        4.494280         4.409224          7.0           4.0     1.0     3.0     3.0     3.0        2.995924         2.989184      1.0        37.385698   
+1  1ff6d7f34acb...  20170908  3.0     1.0     1.0     1.0     1.0        4.634802         3.842536          4.0           2.0     2.0     3.0     3.0     3.0        6.340799         6.720536      4.0        52.117245   
+  [phq4-1] değerler: {nan: 181807, 1.0: 15790, 0.0: 15677, 2.0: 2733, 3.0: 1148}
+  [phq4-2] değerler: {nan: 181807, 0.0: 20288, 1.0: 11487, 2.0: 2446, 3.0: 1127}
+  [phq4-3] değerler: {nan: 181807, 0.0: 21311, 1.0: 10401, 2.0: 2449, 3.0: 1187}
+  [phq4-4] değerler: {nan: 181807, 0.0: 21559, 1.0: 10304, 2.0: 2229, 3.0: 1256}
+  [phq4_resp_mean] değerler: {nan: 181807, 0.806749999523: 5, 1.92100000381: 4, 0.984750032425: 4, 1.13599997759: 4, 0.884500026703: 4, 1.27349996567: 4, 1.15700000525: 4}
+  [phq4_resp_median] değerler: {nan: 181807, 1.09049999714: 8, 0.550999999046: 8, 1.40799999237: 7, 0.518000006676: 7, 0.559000015259: 7, 1.65799999237: 6, 0.697999954224: 6}
+  [phq4_score] değerler: {nan: 181807, 0.0: 11983, 1.0: 5222, 4.0: 4982, 2.0: 4821, 3.0: 3254, 5.0: 1315, 6.0: 1043}
+  [stress] değerler: {nan: 181807, 2.0: 11967, 3.0: 10119, 1.0: 6671, 4.0: 4829, 5.0: 1762}
+
+--- Sensing\Data Dictionary (Daily).csv  (sütun=5, satır=175)
+91 özellik ailesi (aile | kullanılabilirlik | açıklama | birim):
+  uid | All | Unique user ID
+  is_ios | All | Boolean indicating whether the user is an iOS user (1) or an Android u | 0 or 1 -- no unit
+  day | All | Date in the format YYYYMMDD
+  act_in_vehicle | All | Activity duration in vehicle | seconds | full day
+  act_on_bike | All | Activity duration on bike | seconds | full day
+  act_on_foot | Android only | Activity duration on foot  | seconds | full day
+  act_running | iOS only | Activity duration running | seconds | full day
+  act_still | All | Activity duration still (no movement) | seconds | full day
+  act_walking | iOS only | Activity duration walking  | seconds | full day
+  audio_amp_mean | Android only | Mean audio amplitude | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  audio_amp_std | Android only | Standard deviation of audio amplitude | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  audio_convo_duration | Android only | Duration of detected conversations | seconds | full day
+  audio_convo_num | Android only | Number of detected conversations | full day
+  audio_voice | Android only | Ratio of detection of voice to number of inferences made during the pe | full day
+  call_in_duration | Android only | Duration of incoming call | seconds  | full day
+  call_in_num | Android only | Number of incoming calls | full day
+  call_miss_num | Android only | Number of missed calls | full day
+  call_out_duration | Android only | Duration of outgoing calls | seconds | full day
+  call_out_num | Android only | Number of outgoing calls | full day
+  light_mean | Android only | Light mean amplitude | lux | full day
+  light_std | Android only | Light amplitude standard deviation | lux | full day
+  loc_dist | All | Distance traveled | meter | full day
+  loc_visit_num | All | Number of locations visited | full day
+  loc_food_audio_amp | Android only | Mean audio amplitude at location types marked food (i.e., cafeterias) | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_home_audio_amp | Android only | Mean audio amplitude at location types marked home (i.e., it is dorm w | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_social_audio_amp | Android only | Mean audio amplitude at location types marked social (i.e., dorm halls | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_other_dorm_audio_amp | Android only | Mean audio amplitude at location types marked as dorms except the stud | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_self_dorm_audio_amp | Android only | Mean audio amplitude at students' own dorm | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_study_audio_amp | Android only | Mean audio amplitude at location types marked as study places (i.e., l | No unit. The values are NOT RELATED to any concrete calibrated physica | full day
+  loc_food_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_home_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_social_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_other_dorm_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_self_dorm_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_study_audio_voice | Android only | Average ratio of detection of voice to number of inferences made durin | full day
+  loc_food_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_home_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_other_dorm_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_social_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_study_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_self_dorm_convo_duration | Android only | This metric represents the average duration of detected conversations  | minutes | full day
+  loc_food_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_other_dorm_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_self_dorm_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_social_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_study_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_home_convo_num | Android only | This metric represents the average number of detected conversation wit | full day
+  loc_food_dur | All | Time spent at food locations | hours | full day
+  loc_health_dur | All | Time spent at health locations (student clinic) | hours | full day
+  loc_home_dur | All | Time spent at home (when in residence, it refers to dorm and when not  | hours | full day
+  loc_leisure_dur | All | Time spent at leisure places (for example, local grocery store, CVS, c | hours | full day
+  loc_other_dorm_dur | All | Time spent at others' dorms | hours | full day
+  loc_self_dorm_dur | All | Time spent at own dorm | hours | full day
+  loc_social_dur | All | Time spent at social locations | hours | full day
+  loc_study_dur | All | Time spent at study locations | hours | full day
+  loc_workout_dur | All | Time spent at workout locations (sport center, football field, gym etc | hours | full day
+  loc_worship_dur | All | Time spent at religious places on campus (church, chapel etc.) | hours | full day
+  loc_food_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_home_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_other_dorm_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_self_dorm_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_social_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_study_still | All | This metric measures the average amount of time, expressed in minutes, | minutes | full day
+  loc_food_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_home_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_other_dorm_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_self_dorm_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_social_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_study_unlock_duration | All | Average amount of time that a user uses the phone in unlocked state (i | minutes | full day
+  loc_food_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_home_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_other_dorm_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_self_dorm_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_social_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_study_unlock_num | All | Average number of times the user unlocks the phone within each hour sp | full day
+  loc_max_dis_from_campus | All | Maximum distance travelled away from campus | meters | full day
+  other_playing_duration | iOS only | This metric tracks the total length of audio sessions, including any f | seconds | full day
+  other_playing_num | iOS only | This metric tracks the frequency of audio sessions, including any form | full day
+  quality_activity | All | Quality of activity data (max=24) | hours | full day
+  quality_audio | Android only | Quality of audio data (max=24) | hours | full day
+  quality_light | Android only | Quality of light data (max=24) | hours | full day
+  quality_loc | All | Quality of location data (max=24) | hours | full day
+  sleep_duration | All | Sleep duration (based on our predictive model https://dl.acm.org/doi/1 | hours | full day
+  sleep_end | All | Sleep end time | This metric measures time in 7.5-hour epochs starting at 8 PM. For exa | full day
+  sleep_start | All | Sleep start time | This metric measures time in 7.5-hour epochs starting at 8 PM. For exa | full day
+  sms_in_num | Android only | Number of incoming SMS | full day
+  sms_out_num | Android only | Number of outgoing SMS | full day
+  unlock_duration | All | Amount of time that a user uses the phone in unlocked state (i.e., tot | seconds | full day
+  unlock_num | All | Number of lock/unlocks | full day
+  sleep_heathkit_dur | iOS only | Sleep duration (based on iOS health kit) | hours | full day
+  step | iOS only | Number of steps | full day
+
+--- Sensing\Data Dictionary (Hourly).csv  (sütun=5, satır=24)
+24 özellik ailesi (aile | kullanılabilirlik | açıklama | birim):
+  uid | All | Unique user ID
+  is_ios | All | Boolean indicating whether the user is an iOS user (1) or an Android u | 0 or 1 -- no unit
+  day | All | Date in the format YYYYMMDD
+  act_in_vehicle_hr_* | All | Activity duration in vehicle (* reflects numbers from 0 to 23 referrin | seconds | hourly
+  act_on_bike_hr_* | All | Activity duration on bike | seconds | hourly
+  act_on_foot_hr_* | Android only | Activity duration on foot  | seconds | hourly
+  act_running_hr_* | iOS only | Activity duration running | seconds | hourly
+  act_still_hr_* | All | Activity duration still (no movement) | seconds | hourly
+  act_walking_hr_* | iOS only | Activity duration walking  | seconds | hourly
+  act_tilting_hr_* | Android only | Activity duration tilting | seconds | hourly
+  act_unknown_hr_* | All | Activity duration unknown | seconds | hourly
+  audio_amp_mean_hr_* | Android only | Mean audio amplitude | No unit. The values are NOT RELATED to any concrete calibrated physica | hourly
+  audio_amp_std_hr_* | Android only | Standard deviation of audio amplitude | No unit. The values are NOT RELATED to any concrete calibrated physica | hourly
+  audio_convo_duration_hr_* | Android only | Duration of detected conversations | seconds | hourly
+  audio_convo_num_hr_* | Android only | Number of detected conversations | hourly
+  audio_voice_hr_* | Android only | Ratio of detection of voice to number of inferences made during the pe | hourly
+  loc_dist_hr_* | All | Distance traveled | meter | hourly
+  loc_max_dis_from_campus_hr_* | All | Maximum distance travelled away from campus | meters | hourly
+  loc_visit_num_hr_* | All | Number of locations visited | hourly
+  other_playing_duration_hr_* | iOS only | This metric tracks the total length of audio sessions, including any f | seconds | hourly
+  other_playing_num_hr_* | iOS only | This metric tracks the frequency of audio sessions, including any form | hourly
+  unlock_duration_hr_* | All | Amount of time that a user uses the phone in unlocked state (i.e., tot | seconds | hourly
+  unlock_num_hr_* | All | Number of lock/unlocks | hourly
+  step_hr_* | iOS only | Number of steps | hourly
+
+--- Sensing\sensing.csv  (sütun=651)
+geniş tablo: 92 özellik ailesi -> uid(1), is_ios(1), day(1), act_in_vehicle(28), act_on_bike(28), act_on_foot(28), act_running(28), act_still(28), act_tilting(24), act_unknown(24), act_walking(28), audio_amp_mean(28), audio_amp_std(28), audio_convo_duration(28), audio_convo_num(28), audio_voice(28), call_in_duration(4), call_in_num(4), call_miss_num(4), call_out_duration(4), call_out_num(4), light_mean(4), light_std(4), loc_dist(28), loc_food_audio_amp(1), loc_food_audio_voice(1), loc_food_convo_duration(1), loc_food_convo_num(1), loc_food_dur(1), loc_food_still(1), loc_food_unlock_duration(1), loc_food_unlock_num(1), loc_health_dur(1), loc_home_audio_amp(1), loc_home_audio_voice(1), loc_home_convo_duration(1), loc_home_convo_num(1), loc_home_dur(1), loc_home_still(1), loc_home_unlock_duration(1), loc_home_unlock_num(1), loc_leisure_dur(1), loc_max_dis_from_campus(28), loc_other_dorm_audio_amp(1), loc_other_dorm_audio_voice(1), loc_other_dorm_convo_duration(1), loc_other_dorm_convo_num(1), loc_other_dorm_dur(1), loc_other_dorm_still(1), loc_other_dorm_unlock_duration(1), loc_other_dorm_unlock_num(1), loc_self_dorm_audio_amp(1), loc_self_dorm_audio_voice(1), loc_self_dorm_convo_duration(1), loc_self_dorm_convo_num(1), loc_self_dorm_dur(1), loc_self_dorm_still(1), loc_self_dorm_unlock_duration(1), loc_self_dorm_unlock_num(1), loc_social_audio_amp(1), loc_social_audio_voice(1), loc_social_convo_duration(1), loc_social_convo_num(1), loc_social_dur(1), loc_social_still(1), loc_social_unlock_duration(1), loc_social_unlock_num(1), loc_study_audio_amp(1), loc_study_audio_voice(1), loc_study_convo_duration(1), loc_study_convo_num(1), loc_study_dur(1), loc_study_still(1), loc_study_unlock_duration(1), loc_study_unlock_num(1), loc_visit_num(28), loc_workout_dur(1), loc_worship_dur(1), other_playing_duration(28), other_playing_num(28), quality_activity(1), quality_audio(1), quality_light(1), quality_loc(1), sleep_duration(1), sleep_end(1), sleep_start(1), sms_in_num(4), sms_out_num(4), unlock_duration(28), unlock_num(28), sleep_heathkit_dur(1)
+
+--- Sensing\steps.csv  (sütun=30)
+sütunlar: uid, day, step_ep_0, step_ep_1, step_ep_2, step_ep_3, step_hr_0, step_hr_1, step_hr_2, step_hr_3, step_hr_4, step_hr_5, step_hr_6, step_hr_7, step_hr_8, step_hr_9, step_hr_10, step_hr_11, step_hr_12, step_hr_13, step_hr_14, step_hr_15, step_hr_16, step_hr_17, step_hr_18, step_hr_19, step_hr_20, step_hr_21, step_hr_22, step_hr_23
+               uid       day  step_ep_0  step_ep_1  step_ep_2  step_ep_3  step_hr_0  step_hr_1  step_hr_2  step_hr_3  step_hr_4  step_hr_5  step_hr_6  step_hr_7  step_hr_8  step_hr_9  step_hr_10  step_hr_11  step_hr_12  step_hr_13  step_hr_14  step_hr_15  step_hr_16  step_hr_17  step_hr_18  step_hr_19  step_hr_20  step_hr_21  step_hr_22  step_hr_23
+0  1ff6d7f34acb...  20170907      15766        329      11847       3590          0          0          0          0          0          0          0          0        329       2120         355        1300        1296        1367        1168        3535         267         439         848        1299        1104         308          31           

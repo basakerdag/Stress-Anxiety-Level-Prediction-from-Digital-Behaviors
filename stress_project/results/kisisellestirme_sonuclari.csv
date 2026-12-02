@@ -1,0 +1,11 @@
+uyum_gun,yontem,n_kullanici,kisi_basi_auc,fark_vs_taban,iyilesen_orani,wilcoxon_p
+30,Ortak model (taban),192,0.642,0.0,0.0,
+30,"Kişiye özel ince ayar, λ=1",192,0.614,-0.029,0.28,1.3478625897512183e-11
+30,"Kişiye özel ince ayar, λ=10",192,0.642,-0.001,0.44,0.22162315832974955
+30,"Kişiye özel ince ayar, λ=100",192,0.643,0.0,0.46,0.26892610368260617
+30,Kullanıcı kümesi modeli (K=3),192,0.634,-0.008,0.4,8.727926578979922e-05
+60,Ortak model (taban),174,0.637,0.0,0.0,
+60,"Kişiye özel ince ayar, λ=1",174,0.607,-0.03,0.3,3.557994712040679e-08
+60,"Kişiye özel ince ayar, λ=10",174,0.636,-0.001,0.47,0.3057626368345572
+60,"Kişiye özel ince ayar, λ=100",174,0.638,0.001,0.51,0.03939647530150419
+60,Kullanıcı kümesi modeli (K=3),174,0.63,-0.007,0.42,0.008464762275726873

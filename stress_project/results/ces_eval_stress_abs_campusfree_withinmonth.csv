@@ -1,0 +1,6 @@
+,kişi_başı_auc,kişi_başı_auc,havuz_auc,havuz_auc
+,mean,std,mean,std
+model,,,,
+LR C=0.05,0.563,0.007,0.551,0.004
+LR C=1,0.563,0.007,0.551,0.005
+RF,0.581,0.007,0.558,0.033

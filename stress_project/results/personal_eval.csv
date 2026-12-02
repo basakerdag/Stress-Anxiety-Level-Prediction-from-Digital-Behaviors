@@ -1,0 +1,9 @@
+,,kişi_başı_auc,kişi_başı_auc,havuz_auc,havuz_auc
+,,mean,std,mean,std
+özellikler,model,,,,
+kişi-merkezli,Hibrit prob2 K=3,0.517,0.051,0.491,0.03
+kişi-merkezli,LR,0.567,0.029,0.559,0.02
+kişi-merkezli,RF,0.538,0.031,0.505,0.034
+mutlak,Hibrit prob2 K=3,0.506,0.077,0.464,0.064
+mutlak,LR,0.542,0.02,0.492,0.03
+mutlak,RF,0.516,0.04,0.446,0.041

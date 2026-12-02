@@ -1,0 +1,4 @@
+cluster,n,stress_rate,own_model,locked_min_24h,unlock_count_24h,night_unlock_count_24h,sleep_proxy_h_24h,dark_min_24h,charge_min_24h,act_moving_frac_24h,aud_voice_frac_24h,aud_noise_frac_24h,conv_min_24h,conv_count_24h,locked_min_3h,unlock_count_3h,act_moving_frac_3h,aud_voice_frac_3h,aud_noise_frac_3h,conv_min_3h,hour,is_weekend
+0,524,0.2862595419847328,True,839.197,4.815,0.983,6.725,709.867,321.458,0.088,0.272,0.246,358.418,31.344,111.237,0.746,0.115,0.252,0.274,59.682,14.594,0.256
+1,935,0.25026737967914436,True,681.21,3.822,0.706,6.238,548.038,307.771,0.058,0.268,0.182,301.952,28.23,83.806,0.486,0.061,0.242,0.149,45.83,11.51,0.195
+2,427,0.19672131147540983,True,539.593,2.967,0.389,4.961,446.206,355.169,0.058,0.221,0.193,300.819,40.234,54.959,0.225,0.057,0.211,0.17,46.304,9.124,0.234

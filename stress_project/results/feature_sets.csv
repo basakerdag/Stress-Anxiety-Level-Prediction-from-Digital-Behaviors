@@ -1,0 +1,11 @@
+set,model,mean,std
+A) mutlak (mevcut),LR,0.536,0.026
+A) mutlak (mevcut),RF,0.544,0.022
+B) kişiye göre sapma,LR,0.535,0.027
+B) kişiye göre sapma,RF,0.508,0.041
+C) mutlak + sapma,LR,0.522,0.024
+C) mutlak + sapma,RF,0.526,0.038
+D) sapma + dönem (hafta),LR,0.558,0.043
+D) sapma + dönem (hafta),RF,0.527,0.041
+E) mutlak + sapma + dönem,LR,0.532,0.03
+E) mutlak + sapma + dönem,RF,0.542,0.041

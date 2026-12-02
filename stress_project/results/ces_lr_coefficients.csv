@@ -1,0 +1,14 @@
+feature,label,coef
+z_vehicle_min,Araçta geçirilen süre,-0.9614467614530531
+z_sleep_h,Uyku süresi,-0.7962760778163197
+z_conv_count,Konuşma sayısı,-0.7638064776765935
+z_still_min,Hareketsiz geçirilen süre,0.6622380700626913
+z_moving_min,Hareketli geçirilen süre,-0.5181821206724224
+z_loc_visits,Ziyaret edilen yer sayısı,0.48391690014283173
+z_unlock_count,Kilit açma sayısı,0.4225831849409692
+z_steps,Adım sayısı,0.23179801032917074
+z_loc_dist_km,Kat edilen mesafe,0.14139131603759542
+z_unlock_min,Telefonun açık kaldığı süre,-0.10960006406210787
+z_conv_min,Konuşma süresi,-0.06581927545273314
+is_weekend,Hafta sonu,-0.041943803024990414
+z_night_unlock_count,Gece kilit açma (23:00-06:00),0.02720920448041365

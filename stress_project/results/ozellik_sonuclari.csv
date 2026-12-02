@@ -1,0 +1,9 @@
+deney,kisi_basi_auc,std,havuz_auc
+D  Z + takvim [mevcut yeni model],0.646,0.01,0.619
+E  D + önceki 3 gün,0.655,0.011,0.626
+F  D + dünle fark (delta),0.646,0.01,0.619
+G  D + 7 gün değişkenlik (std7),0.648,0.009,0.617
+H  D + dönem içi gün (term_day),0.645,0.01,0.617
+I  E + delta + std7 + term_day,0.656,0.009,0.623
+J  I  → LR+RF harman,0.662,0.011,0.621
+K  E  → LR+RF harman,0.659,0.011,0.622

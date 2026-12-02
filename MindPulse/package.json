@@ -1,0 +1,36 @@
+{
+  "name": "stress-prediction-app",
+  "version": "1.0.0",
+  "private": true,
+  "main": "node_modules/expo/AppEntry.js",
+  "scripts": {
+    "start": "expo start",
+    "android": "expo start --android",
+    "ios": "expo start --ios"
+  },
+  "dependencies": {
+    "@expo/metro-runtime": "~58.0.17",
+    "@expo/vector-icons": "*",
+    "@react-native-async-storage/async-storage": "2.2.0",
+    "expo": "~58.1.0",
+    "expo-status-bar": "*",
+    "react": "19.3.0",
+    "react-dom": "19.3.0",
+    "react-native": "*",
+    "react-native-web": "^0.21.4"
+  },
+  "devDependencies": {},
+  "expo": {
+    "name": "MindPulse",
+    "slug": "mindpulse",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "package": "com.mindpulse.stressprediction"
+    }
+  }
+}
